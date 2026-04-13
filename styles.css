@@ -195,6 +195,61 @@ a:hover {
   padding: clamp(3rem, 8vw, 5rem) 0 clamp(4rem, 10vw, 6rem);
 }
 
+@media (max-width: 599px) {
+  .hero-copy {
+    text-align: center;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+}
+
+.hero-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 600px) {
+  .hero-intro {
+    flex-direction: row;
+    align-items: center;
+    text-align: left;
+    gap: 1.5rem;
+  }
+}
+
+.hero-photo {
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.hero-photo img {
+  display: block;
+  width: clamp(128px, 32vw, 176px);
+  height: clamp(128px, 32vw, 176px);
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid rgba(61, 214, 195, 0.55);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4), 0 0 0 1px var(--border);
+}
+
+.hero-intro-text {
+  min-width: 0;
+}
+
+.hero-intro-text .eyebrow {
+  margin-bottom: 0.5rem;
+}
+
+.hero-intro-text h1 {
+  margin-bottom: 0;
+}
+
 .hero-grid {
   display: grid;
   gap: 2.5rem;
